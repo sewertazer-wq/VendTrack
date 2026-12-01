@@ -1,7 +1,4 @@
 // Contributor: Alexandra Nicole Duyan
-// Contributor:
-// Contributor:
-// Contributor:
 
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
