@@ -1,5 +1,3 @@
-// Contributor: Nathan Zabala
-
 import React, { useCallback, useEffect, useState } from 'react';
 import {
   BarChart3,
